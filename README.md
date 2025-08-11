@@ -1,2 +1,1 @@
-# my-repo
-first repository
+# my first deature implementation
